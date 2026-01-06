@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "archivo";
+  src: url("../fonts/ArchivoBlack-Regular.woff") format("woff");
+  font-style: normal;
+}
+@font-face {
+  font-family: "google";
+  src: url("../fonts/GoogleSansFlex-VariableFont_GRAD\,ROND\,opsz\,slnt\,wdth\,wght.woff")
+    format("woff");
+  font-style: normal;
+}

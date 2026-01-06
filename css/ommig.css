@@ -1,0 +1,164 @@
+section {
+  border-radius: var(--border-radius-card);
+  margin-bottom: 2.5rem;
+}
+
+section:nth-of-type(1),
+section:nth-of-type(3) {
+  background: var(--color-card1-bg);
+  margin: 1rem;
+}
+
+section:nth-of-type(2) {
+  background: var(--color-card2-bg);
+  margin: 1rem;
+}
+
+section:nth-of-type(1) p,
+section:nth-of-type(3) p {
+  color: var(--color-card1-text);
+}
+
+section:nth-of-type(2) p {
+  color: var(--color-card2-text);
+}
+
+.h1_ommig {
+  margin-top: 4rem;
+  margin-left: 2rem;
+}
+
+article {
+  padding: 1.5rem;
+}
+
+.sofie {
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  position: relative;
+}
+
+.sofie img {
+  margin: auto;
+  display: block;
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+  margin-bottom: 3rem;
+}
+
+.heart {
+  width: 20px;
+  vertical-align: middle;
+  border-radius: 0;
+}
+
+.ommig {
+  margin: 2rem;
+}
+
+.hjerte p {
+  margin-left: 2rem;
+  margin-bottom: 3rem;
+}
+
+.galleri {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.galleri img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  box-shadow: var(--drop-shadow);
+}
+
+.billede1 {
+  grid-column: 1 / 3;
+  grid-row: 1;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  width: 100%;
+}
+
+.billede2 {
+  grid-column: 1/2;
+  grid-row: 2;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  width: 100%;
+}
+
+.billede3 {
+  grid-column: 2/3;
+  grid-row: 2;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  width: 100%;
+}
+
+.fakta1,
+.fakta2,
+.red,
+.blue {
+  padding-bottom: 1rem;
+  padding-top: 0.2rem;
+  border-radius: var(--border-radius-img);
+}
+
+.card {
+  box-shadow: var(--drop-shadow);
+}
+
+@media (width>800px) {
+  .sofie {
+    height: auto;
+    max-height: none;
+    grid-column: 2/3;
+  }
+
+  .sofie img {
+    object-position: center;
+  }
+
+  .grid_1-1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 1.5rem;
+  }
+
+  .galleri {
+    grid-column: 1/3;
+  }
+
+  .galleri2 {
+    grid-column: 3/5;
+  }
+
+  .fakta1 {
+    grid-column: 3/5;
+  }
+
+  .fakta2 {
+    grid-column: 1/3;
+    grid-row: 1/2;
+  }
+
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 1rem;
+    gap: 2rem;
+    margin-bottom: 5rem;
+  }
+
+  .ommig {
+    grid-column: 1/2;
+    grid-row: 1;
+  }
+}

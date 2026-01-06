@@ -1,0 +1,32 @@
+.tema {
+  background: var(--color-card-tema-bg);
+  color: var(--color-card-tema-text);
+  text-decoration: none;
+  font-family: var(--font-family-headline);
+}
+
+.portfolio {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2em;
+  margin: 0em 5em;
+  margin-bottom: 5rem;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--color-card-tema-bg);
+  border-radius: 0px 30px;
+  padding: 2rem;
+  box-shadow: var(--drop-shadow);
+
+  text-decoration: none;
+}
+
+h1,
+.text {
+  margin: 2rem;
+}

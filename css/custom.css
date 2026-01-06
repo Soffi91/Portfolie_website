@@ -1,0 +1,59 @@
+:root {
+  /* Body */
+  --background-color: #fffffb;
+
+  /* Header */
+  --color-header-bg: #b91c27;
+  --color-header-text: #fffffb;
+  --color-header-text-hover: #010055;
+
+  /* Text */
+  --color-h1: #580017;
+  --color-h2-primary: #580017;
+  --color-h2-red: #efe1e5;
+  --color-h2-blue: #cfcee4;
+  --color-text: #010030;
+
+  /* Footer */
+  --color-footer-bg: #fffffb;
+  --color-footer-text: #000;
+  --size-footer-text: 1rem;
+
+  /* Borders */
+  --border-radius-card: 40px;
+  --border-radius-img: 40px;
+  --border-radius-knap: 40px 40px 20px 20px;
+
+  /* Drop shadow */
+  --drop-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.5);
+
+  /* CTA */
+  --color-cta1-bg: #580017;
+  --color-cta2-bg: #010055;
+  --color-cta-text: #fff;
+  --size-cta-mobil-text: 30px;
+  --size-cta-desktop-text: 30px;
+
+  /* Hover */
+  --color-cta1-hover-bg: #efe1e5;
+  --color-cta1-hover-text: #580017;
+  --color-cta2-hover-bg: #cfcee4;
+  --color-cta2-hover-text: #010055;
+
+  /* Cards */
+  --color-card-tema-bg: #580017;
+  --color-card-tema-text: #efe1e5;
+  --color-card1-bg: #580017;
+  --color-card1-text: #efe1e5;
+  --color-card2-bg: #010055;
+  --color-card2-text: #cfcee4;
+
+  /* Fonts */
+  --font-family-headline: archivo;
+  --font-family-text: google;
+
+  /* Skriftstørrelse */
+  --size-h1: clamp(3rem, 5vw, 6rem);
+  --size-h2: clamp(30px, 4vw, 50px);
+  --size-p: clamp(1.5rem, 1vw, 2rem);
+}
