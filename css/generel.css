@@ -6,6 +6,7 @@ img {
   max-width: 100%;
   border-radius: var(--border-radius-img);
   object-fit: cover;
+  aspect-ratio: 4 / 3;
 }
 body {
   background: var(--background-color);
@@ -29,6 +30,7 @@ header {
   max-height: 3rem;
   border-radius: 0;
   display: block;
+  aspect-ratio: 0;
 }
 
 .logo_footer {
